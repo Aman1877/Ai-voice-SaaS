@@ -40,3 +40,7 @@ One Voice can be used to create many Generations, while each Generation belongs 
 ### db.ts
 
 This file is the Prisma equivalent of a MongoDB connection file. It creates one Prisma Client, connects it to the PostgreSQL database using DATABASE_URL, and exports it so the rest of the application can use it.
+
+### Why use railway
+
+Instead of installing PostgreSQL on your own computer or managing a server, Railway gives you a hosted PostgreSQL database.
